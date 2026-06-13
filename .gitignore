@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données locales / modèles
+all-data.csv
+results/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Environnements
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Résultats CSV
+results_before_finetuning.csv
+results_after_finetuning.csv
